@@ -1,0 +1,12 @@
+# Copy to terraform.tfvars and fill in your project ID.
+# terraform.tfvars is gitignored.
+
+project_id = "YOUR_GCP_PROJECT_ID"
+region     = "europe-west2" # London
+bq_location = "europe-west2"
+
+# Optional cost guard (PROJECT_PLAN: $10 budget alert)
+# enable_budget             = true
+# billing_account_id        = "XXXXXX-XXXXXX-XXXXXX"
+# budget_amount_usd         = 10
+# budget_notification_email = "you@example.com"

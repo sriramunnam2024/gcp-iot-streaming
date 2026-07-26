@@ -1,0 +1,30 @@
+{
+  "name": "IoT sensor Pub/Sub to BigQuery (+ alerts)",
+  "description": "Streaming pipeline: parse/validate IoT JSON, flag anomalies, write readings + 1m metrics, publish alerts.",
+  "parameters": [
+    {
+      "name": "input_subscription",
+      "label": "Pub/Sub input subscription",
+      "helpText": "projects/<project>/subscriptions/iot-sensor-events-sub",
+      "isOptional": false
+    },
+    {
+      "name": "output_table",
+      "label": "BigQuery readings table",
+      "helpText": "project:dataset.table e.g. gcp-iot-streaming-20260726:iot.sensor_readings",
+      "isOptional": false
+    },
+    {
+      "name": "metrics_table",
+      "label": "BigQuery 1-min metrics table",
+      "helpText": "project:dataset.table e.g. gcp-iot-streaming-20260726:iot.device_metrics_1m",
+      "isOptional": false
+    },
+    {
+      "name": "alerts_topic",
+      "label": "Pub/Sub alerts topic",
+      "helpText": "projects/<project>/topics/iot-alerts",
+      "isOptional": false
+    }
+  ]
+}
